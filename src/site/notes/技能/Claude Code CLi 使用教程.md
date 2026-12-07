@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-07T14:38:48.602+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-07 14:38","type":"skill","description":null,"status":"active"}}
+{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-07T20:43:18.867+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-07 14:38","type":"skill","description":null,"status":"active"}}
 ---
 
 
@@ -230,11 +230,7 @@ npm install -g @anthropic-ai/claude-code@latest
 
 - 官方提供的 Claude Desktop 或者 web 界面，但需要翻墙和登录（被封号的话就用不了了）
 - github 上各种各样包装 Claude Code 的桌面客户端。
-- VSCode 或者各类 IDE 提供的插件
-
-这里以 VSCode 的插件为例：打开 VSCode，下载插件：Claude Code for VS Code
-
-![Pasted image 20261207122833.png](/img/user/%E9%99%84%E4%BB%B6/%E5%9B%BE%E7%89%87/Pasted%20image%2020261207122833.png)
+- VSCode 或者各类 IDE 提供的插件，比如 VSCode 中的 Claude Code for VS Code 插件（但显示逻辑、信息密度远不如终端版）
 
 ## 使用
 
