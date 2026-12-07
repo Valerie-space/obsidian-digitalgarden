@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-07T13:01:09.489+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-07 13:00","type":"skill","description":null,"status":"active"}}
+{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-07T13:33:56.086+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-07 13:29","type":"skill","description":null,"status":"active"}}
 ---
 
 
@@ -11,18 +11,18 @@
 
 - [[技能/Claude Code CLi 使用教程#Claude Code CLi 使用教程\|#Claude Code CLi 使用教程]]
 - [[技能/Claude Code CLi 使用教程#前置准备\|#前置准备]]
-    - [[技能/Claude Code CLi 使用教程#环境检查\|#环境检查]]
-    - [[技能/Claude Code CLi 使用教程#Node.js 安装\|#Node.js 安装]]
-    - [[技能/Claude Code CLi 使用教程#Git 安装与配置\|#Git 安装与配置]]
-        - [[技能/Claude Code CLi 使用教程#Git 安装\|#Git 安装]]
-        - [[技能/Claude Code CLi 使用教程#Git 配置\|#Git 配置]]
+	- [[技能/Claude Code CLi 使用教程#环境检查\|#环境检查]]
+	- [[技能/Claude Code CLi 使用教程#Node.js 安装\|#Node.js 安装]]
+	- [[技能/Claude Code CLi 使用教程#Git 安装与配置\|#Git 安装与配置]]
+		- [[技能/Claude Code CLi 使用教程#Git 安装\|#Git 安装]]
+		- [[技能/Claude Code CLi 使用教程#Git 配置\|#Git 配置]]
 - [[技能/Claude Code CLi 使用教程#Claude Code 安装\|#Claude Code 安装]]
-    - [[技能/Claude Code CLi 使用教程#获取 DeepSeek API\|#获取 DeepSeek API]]
-    - [[技能/Claude Code CLi 使用教程#Claude Code Cli 安装\|#Claude Code Cli 安装]]
-    - [[技能/Claude Code CLi 使用教程#Claude Code Cli 配置\|#Claude Code Cli 配置]]
+	- [[技能/Claude Code CLi 使用教程#获取 DeepSeek API\|#获取 DeepSeek API]]
+	- [[技能/Claude Code CLi 使用教程#Claude Code Cli 安装\|#Claude Code Cli 安装]]
+	- [[技能/Claude Code CLi 使用教程#Claude Code Cli 配置\|#Claude Code Cli 配置]]
 	- [[技能/Claude Code CLi 使用教程#Claude Code 图形化界面\|#Claude Code 图形化界面]]
 - [[技能/Claude Code CLi 使用教程#使用\|#使用]]
-    - [[技能/Claude Code CLi 使用教程#更新与卸载\|#更新与卸载]]
+	- [[技能/Claude Code CLi 使用教程#更新与卸载\|#更新与卸载]]
 
 ## 前置准备
 
@@ -244,3 +244,48 @@ npm 方式安装的版本不会自动更新，需要手动执行更新命令。
 npm install -g @anthropic-ai/claude-code@latest   # 更新
 npm uninstall -g @anthropic-ai/claude-code        # 卸载
 ```
+
+或者直接用 claude 自带的命令进行更新：
+
+```bash
+claude update
+```
+
+### Claude Code 工作目录
+
+```bash
+your-project/                # 项目根目录
+├── 乱七八糟的文件和文件夹
+├── CLAUDE.md                # 规则文件
+└── .claude/                 # Claude Code 项目级配置目录
+    ├── settings.json        # 项目核心配置
+    ├── commands/            # 自定义快捷斜杠命令
+    ├── agents/              # 自定义子代理
+    ├── rules/               # 按路径加载的规则
+    ├── hooks/               # 事件钩子配置
+    └── skills/              # 自定义技能
+
+```
+
+`CLAUDE.md` 和 `rules/` 是 Claude Code 的规则文件。Claude Code 每次回答前都会读取规则文件作为项目的背景信息。可以用 `/init` 来创建规则文件或者手动写（建议自己写）
+
+`.claude` 下的文件夹分别代表了一种 Agent 能力。其中 commands、skills 值得额外了解一下。（具体如何使用请自行研究）
+
+Claude Code 的规则文件、配置文件、能力都分为全局级别和项目级别。项目级优先级高于全局级。
+
+### 命令与操作
+
+`shift+tab`：修改模式。
+
+- auto mode on: 自动模式，Claude 无需人工批准即可执行绝大多数操作。
+- manual mode on: 手动模式，每一步操作都需要人工批准
+- accept edits on: 接受编辑模式，文件编辑无需人工批准；运行命令需要人工批准
+- plan mode on: 当需要完成一个复杂任务时，采取这种方式。Claude Code 先根据你的需求来撰写计划（Plan），计划批准后，它才会根据计划执行。
+
+`/rewind`：执行后 claude 会列出最近的每一次操作，可以回滚它修改的内容以及对话上下文。注意，只能回滚 claude 直接创建或编辑的文件
+
+`/context` 看上下文。上下文太长，该对话会失焦（也就是回复质量变差）；超过 70% 用 `/compact` 压缩上下文。
+
+`claude --resume`：终端关掉后或者退出 claude 后，可以用该命令来恢复对话历史
+
+`/agents` 创建子代理。或者直接告诉 Claude Code 创建子代理也行，不需要命令。过程杂乱，结论清晰的任务用子代理，防止污染主 agent 上下文。而需要上下文信息才能做好的任务不要给子代理
