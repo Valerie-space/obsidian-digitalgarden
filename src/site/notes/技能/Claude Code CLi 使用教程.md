@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-07T13:35:08.499+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-07 13:34","type":"skill","description":null,"status":"active"}}
+{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-07T14:38:48.602+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-07 14:38","type":"skill","description":null,"status":"active"}}
 ---
 
 
@@ -269,7 +269,11 @@ your-project/                # 项目根目录
 
 ```
 
-`CLAUDE.md` 和 `rules/` 是 Claude Code 的规则文件。Claude Code 每次回答前都会读取规则文件作为项目的背景信息。可以用 `/init` 来创建规则文件或者手动写（建议自己写）
+`CLAUDE.md` 和 `rules/` 存放 Claude Code 的规则文件。
+
+- Claude Code 每次回答前都会读取规则文件作为项目的背景信息。
+- 单个 CLAUDE.md，控制在 200 行以内时，规则遵守率为 92%。超过 300 行后，常常记不住规则。
+- 在子目录中启动 claude，agent 会自动加载上级的 claude.md
 
 `.claude` 下的文件夹分别代表了一种 Agent 能力。其中 commands、skills 值得额外了解一下。（具体如何使用请自行研究）
 
@@ -291,3 +295,7 @@ Claude Code 的规则文件、配置文件、能力都分为全局级别和项�
 `claude --resume`：终端关掉后或者退出 claude 后，可以用该命令来恢复对话历史
 
 `/agents` 创建子代理。或者直接告诉 Claude Code 创建子代理也行，不需要命令。过程杂乱，结论清晰的任务用子代理，防止污染主 agent 上下文。而需要上下文信息才能做好的任务不要给子代理
+
+`/init`：来创建规则文件 CLAUDE.md，不过建议自己手动写
+
+`/memory`：查看当前会话涉及的 CLAUDE.md
