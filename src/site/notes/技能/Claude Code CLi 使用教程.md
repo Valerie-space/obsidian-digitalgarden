@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-07T13:33:56.086+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-07 13:29","type":"skill","description":null,"status":"active"}}
+{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-07T13:35:08.499+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-07 13:34","type":"skill","description":null,"status":"active"}}
 ---
 
 
@@ -23,6 +23,8 @@
 	- [[技能/Claude Code CLi 使用教程#Claude Code 图形化界面\|#Claude Code 图形化界面]]
 - [[技能/Claude Code CLi 使用教程#使用\|#使用]]
 	- [[技能/Claude Code CLi 使用教程#更新与卸载\|#更新与卸载]]
+	- [[技能/Claude Code CLi 使用教程#Claude Code 工作目录\|#Claude Code 工作目录]]
+	- [[技能/Claude Code CLi 使用教程#命令与操作\|#命令与操作]]
 
 ## 前置准备
 
