@@ -1,11 +1,28 @@
 ---
-{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T09:50:00.988+08:00","updated":"2026-12-07T12:57:55.024+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-07 12:56","type":"skill","description":null,"status":"active"}}
+{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-07T13:01:09.489+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-07 13:00","type":"skill","description":null,"status":"active"}}
 ---
 
 
 # Claude Code CLi 使用教程
 
 > 本教程基于 Window11 操作系统。不适用于其她操作系统。
+
+## 目录
+
+- [[技能/Claude Code CLi 使用教程#Claude Code CLi 使用教程\|#Claude Code CLi 使用教程]]
+- [[技能/Claude Code CLi 使用教程#前置准备\|#前置准备]]
+    - [[技能/Claude Code CLi 使用教程#环境检查\|#环境检查]]
+    - [[技能/Claude Code CLi 使用教程#Node.js 安装\|#Node.js 安装]]
+    - [[技能/Claude Code CLi 使用教程#Git 安装与配置\|#Git 安装与配置]]
+        - [[技能/Claude Code CLi 使用教程#Git 安装\|#Git 安装]]
+        - [[技能/Claude Code CLi 使用教程#Git 配置\|#Git 配置]]
+- [[技能/Claude Code CLi 使用教程#Claude Code 安装\|#Claude Code 安装]]
+    - [[技能/Claude Code CLi 使用教程#获取 DeepSeek API\|#获取 DeepSeek API]]
+    - [[技能/Claude Code CLi 使用教程#Claude Code Cli 安装\|#Claude Code Cli 安装]]
+    - [[技能/Claude Code CLi 使用教程#Claude Code Cli 配置\|#Claude Code Cli 配置]]
+	- [[技能/Claude Code CLi 使用教程#Claude Code 图形化界面\|#Claude Code 图形化界面]]
+- [[技能/Claude Code CLi 使用教程#使用\|#使用]]
+    - [[技能/Claude Code CLi 使用教程#更新与卸载\|#更新与卸载]]
 
 ## 前置准备
 
@@ -205,7 +222,7 @@ npm install -g @anthropic-ai/claude-code@latest
 
 ![Pasted image 20261207121948.png](/img/user/%E9%99%84%E4%BB%B6/%E5%9B%BE%E7%89%87/Pasted%20image%2020261207121948.png)
 
-## Claude Code 图形化界面
+### Claude Code 图形化界面
 
 至此，我们安装了终端界面的 Claude Code，它已经是完整版。但如果你并不喜欢终端版本，想要图形化界面。可以考虑：
 
