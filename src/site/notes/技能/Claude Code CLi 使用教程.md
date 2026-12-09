@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-09T19:07:30.443+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-09 19:05","type":"skill","description":null,"status":"active"}}
+{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-09T19:12:32.075+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-09 19:07","type":"skill","description":null,"status":"active"}}
 ---
 
 
@@ -176,18 +176,25 @@ npm install -g @anthropic-ai/claude-code@latest
 
 安装完成后，直接输入 `claude -v`，如果正确输出版本号，则安装成功。
 
-接着，输入`claude`。**这一步不能跳过**，用于初始化后面的文件。出现下面的报错是正常的，直接略过即可。
+接着，输入 `claude`。**这一步不能跳过**，用于初始化后面的文件。出现下面的报错是正常的，直接略过即可。
 
 ![Pasted image 20261209190559.png](/img/user/%E9%99%84%E4%BB%B6/%E5%9B%BE%E7%89%87/Pasted%20image%2020261209190559.png)
+
 ### Claude Code Cli 配置
 
 打开 `C:\Users\你的用户名\.claude`，`.claude` 是 Claude Code 的配置文件目录，分为全局和项目级。此处为全局配置文件目录。
 
-在该文件夹下新建 `settings.json`：
+先设置一下文件扩展名：
+
+![Pasted image 20261209191021.png](/img/user/%E9%99%84%E4%BB%B6/%E5%9B%BE%E7%89%87/Pasted%20image%2020261209191021.png)
+
+在该文件夹下新建一个文本文档，把 `.txt` 后缀也给选上，然后改名为 `settings.json`
+
+![Pasted image 20261209191133.png](/img/user/%E9%99%84%E4%BB%B6/%E5%9B%BE%E7%89%87/Pasted%20image%2020261209191133.png)
 
 ![Pasted image 20261207121459.png](/img/user/%E9%99%84%E4%BB%B6/%E5%9B%BE%E7%89%87/Pasted%20image%2020261207121459.png)
 
-内容复制以下内容，修改一下 API key 即可。注意保存文件。
+打开 `settings.json`，复制以下内容，修改一下 API key 即可。注意保存文件。
 
 ```txt
 {
@@ -233,7 +240,6 @@ npm install -g @anthropic-ai/claude-code@latest
 
 - 官方提供的 Claude Desktop 或者 web 界面，但需要翻墙和登录（被封号的话就用不了了）
 - github 上各种各样支持 Claude Code 的桌面客户端。比如 [T3 Code](https://t3.codes/zh)
-
 
 ## 使用
 
