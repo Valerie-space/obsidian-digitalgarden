@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-09T19:52:22.692+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-09 19:39","type":"skill","description":null,"status":"active"}}
+{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-09T19:52:47.286+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-09 19:52","type":"skill","description":null,"status":"active"}}
 ---
 
 
