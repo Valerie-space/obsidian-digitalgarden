@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-09T19:12:55.202+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-09 19:07","type":"skill","description":null,"status":"active"}}
+{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-09T19:35:34.695+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-09 19:13","type":"skill","description":null,"status":"active"}}
 ---
 
 
@@ -214,9 +214,6 @@ npm install -g @anthropic-ai/claude-code@latest
   }
 }
 ```
-
-> 此文写于 2026 年 12 月 07 日，若 claude 无法成功运行，可能是因为 deepseek 更改了配置。详细见 [接入 Claude Code | DeepSeek API Docs](https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/claude_code/)，找到 Windows 对应的位置，对照这个来改：
-> ![Pasted image 20261207120808.png](/img/user/%E9%99%84%E4%BB%B6/%E5%9B%BE%E7%89%87/Pasted%20image%2020261207120808.png)
 
 打开 powershell，输入 `claude` 命令：
 
