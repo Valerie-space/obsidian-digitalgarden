@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-09T19:39:15.932+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-09 19:39","type":"skill","description":null,"status":"active"}}
+{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-09T19:52:22.692+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-09 19:39","type":"skill","description":null,"status":"active"}}
 ---
 
 
@@ -219,11 +219,11 @@ npm install -g @anthropic-ai/claude-code@latest
 
 ![Pasted image 20261207121730.png](/img/user/%E9%99%84%E4%BB%B6/%E5%9B%BE%E7%89%87/Pasted%20image%2020261207121730.png)
 
-即可成功打开。选择你喜欢的模式。
+即可成功打开。选择你喜欢的模式。按 enter 即可确定
 
 ![Pasted image 20261207121801.png](/img/user/%E9%99%84%E4%BB%B6/%E5%9B%BE%E7%89%87/Pasted%20image%2020261207121801.png)
 
-选择 “Yes, I trust this folder”：
+选择 “Yes, I trust this folder”。按 enter 即可确定。
 
 ![Pasted image 20261207121857.png](/img/user/%E9%99%84%E4%BB%B6/%E5%9B%BE%E7%89%87/Pasted%20image%2020261207121857.png)
 
