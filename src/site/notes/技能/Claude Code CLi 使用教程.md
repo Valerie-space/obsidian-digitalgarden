@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-09T19:35:34.695+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-09 19:13","type":"skill","description":null,"status":"active"}}
+{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-09T19:39:15.932+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-09 19:39","type":"skill","description":null,"status":"active"}}
 ---
 
 
@@ -194,7 +194,7 @@ npm install -g @anthropic-ai/claude-code@latest
 
 ![Pasted image 20261207121459.png](/img/user/%E9%99%84%E4%BB%B6/%E5%9B%BE%E7%89%87/Pasted%20image%2020261207121459.png)
 
-打开 `settings.json`，复制以下内容，**修改一下 API key** 即可。注意保存文件。
+打开 `settings.json`，复制以下内容，**修改一下 API key** 即可。注意保存文件（**如果文件名旁边有个灰色小点，就说明文件还未保存**）。
 
 ```txt
 {
