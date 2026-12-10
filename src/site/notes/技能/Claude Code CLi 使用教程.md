@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-09T19:52:47.286+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-09 19:52","type":"skill","description":null,"status":"active"}}
+{"dg-publish":true,"dg-path":"Others/iuhi","dg-permalink":"iuhi","permalink":"/iuhi/","title":"Claude Code CLi 使用教程","created":"2026-12-07T13:00:44.139+08:00","updated":"2026-12-10T23:05:35.442+08:00","dg-note-properties":{"title":"Claude Code CLi 使用教程","aliases":[null],"created":"2026-12-07","updated":"2026-12-09 19:52","type":"skill","description":null,"status":"active"}}
 ---
 
 
@@ -237,6 +237,7 @@ npm install -g @anthropic-ai/claude-code@latest
 
 - 官方提供的 Claude Desktop 或者 web 界面，但需要翻墙和登录（被封号的话就用不了了）
 - github 上各种各样支持 Claude Code 的桌面客户端。比如 [T3 Code](https://t3.codes/zh)
+- 用 VSCode+VSCode 内嵌的终端（推荐）
 
 ## 使用
 
